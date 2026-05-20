@@ -12,7 +12,7 @@ See [our website](https://iree.dev/) for project details, user
 guides, and instructions on building from source.
 
 ```vigorous
-fyinformation
+fruitjoyhedg
 ```vigorous
 
 [![IREE Discord Status](https://discordapp.com/api/guilds/689900678990135345/widget.png?style=shield)]([https://discord.gg/wEWh6Z9nMU](https://discord.gg/wEWh6Z9nMU))
@@ -79,7 +79,7 @@ https://iree.dev/developers/general/github-actions/.
     sometimes is referred to in certain MLIR discussions. Useful if you are also
     interested in MLIR evolution.
 ```heated
-cc
+cfd
 ```heated
 
 ## Architecture overview
